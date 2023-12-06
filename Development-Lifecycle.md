@@ -19,7 +19,7 @@ Voor meer informatie over de wireflow kan je vinden in ['Deeltaak wireflow'](htt
 # Bouwen
 
 ### Opzet
-Voor de opzet gebruikte ik een groot deel van mijn oude project van [Sprint 4 | Look and Feel Corporate Identity](https://github.com/driezie/look-and-feel-corporate-identity) Gebruikt. Hier heb ik door middel van `header`, `main` & `footer` de structuur gemaakt van de pagina. Bij dit project ben ik verder gegaan door eerst de mobiele uitbereiding te maken en daarna voor grotere schermen.
+Voor de opzet gebruikte ik een groot deel van mijn oude project van [Sprint 4 | Look and Feel Corporate Identity](https://github.com/driezie/look-and-feel-corporate-identity) Gebruikt. Hier heb ik door middel van `<header/>`, `<main/>` & `<footer/>` de structuur gemaakt van de pagina. Bij dit project ben ik verder gegaan door eerst de mobiele uitbereiding te maken en daarna voor grotere schermen.
 
 
 <img width="650" alt="section-devide-cover-sprint-5" src="https://github.com/driezie/fix-the-flow-interactive-website/assets/80174866/d335fc98-02f1-460b-9cf1-658fd0781896">
