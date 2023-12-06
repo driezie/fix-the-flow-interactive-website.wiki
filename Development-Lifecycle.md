@@ -39,8 +39,6 @@ Ik heb mijn code in de repository op GitHub gezet. Ook staat de pagina live zoda
 
 [klik hier om naar de live url te gaan](https://driezie.github.io/fix-the-flow-interactive-website/)
 
-<img width="650" alt="developmentlifecycle-sover-sprint-5-versie2" src="https://github.com/driezie/fix-the-flow-interactive-website/assets/80174866/e529eb56-6e82-42fd-9c37-3cf08ae60525">
-
 # Codevoorbeelden
 Bij de dropdown menu's heb ik een speciale manier gevonden hoe ik de dropdown wil laten werken. Ik heb speciaal gekozen om door middel van 1 dropdown open te hebben een goede functie te laten werken. Hier is een codevoorbeeld over mijn dropdown
 
