@@ -21,13 +21,21 @@ Voor meer informatie over de wireflow kan je vinden in ['Deeltaak wireflow'](htt
 ### Opzet
 Voor de opzet gebruikte ik een groot deel van mijn oude project van [Sprint 4 | Look and Feel Corporate Identity](https://github.com/driezie/look-and-feel-corporate-identity) Gebruikt. Hier heb ik door middel van `header`, `main` & `footer` de structuur gemaakt van de pagina. Bij dit project ben ik verder gegaan door eerst de mobiele uitbereiding te maken en daarna voor grotere schermen.
 
+
+<img width="650" alt="section-devide-cover-sprint-5" src="https://github.com/driezie/fix-the-flow-interactive-website/assets/80174866/d335fc98-02f1-460b-9cf1-658fd0781896">
+
+
 ### Navigatie
 Ik heb voor mijn menu op mobiel een hamburger menu gemaakt. Deze opent een menu die hele overlay van de scherm inneemt. Hier in krijg je verschillende dropdown menu's waarin je kan navigeren. Ik heb speciaal gekozen dat als je 1 dropdown opent, de andere dropdowns dicht gaan via mijn JavaScript script. Anders kan het zijn dat je veel te veel links hebt om door te kijken. Dit is goed kwa accessibility maar ook voor een algemeen iemand die even snel een link moet zoeken en dus niet alles hoeft door te lezen.
 
+<img width="413" alt="image" src="https://github.com/driezie/fix-the-flow-interactive-website/assets/80174866/166dfaec-c3cb-450f-8528-296c946a7fc4">
 
 
-# Fitleren & Soorteren Pop-up
-Voor het filteren van huizen & groepen wil ik een popup methode maken. Deze zal ongeveer hetzelfde eruit zien als een hamburger menu maar helemaak omgebouwd zodat het er goed uit ziet voor een filter en sorteer menu.
+# Filteren & Sorteren Pop-up
+Voor het filteren van huizen & groepen wil ik een popup methode maken. Deze zal ongeveer hetzelfde eruit zien als een hamburger menu maar helemaal omgebouwd zodat het er goed uit ziet voor een filter en sorteer menu.
+
+<img width="182" alt="image" src="https://github.com/driezie/fix-the-flow-interactive-website/assets/80174866/e06b3a5e-0db8-46c5-abe6-8feae83bb7ec">
+
 
 Als ik op opslaan druk zullen alle filter opdrachten worden opgeslagen en zal de lijst aangepast worden door middel van de informatie die ik heb doorgegeven in de popup. Deze popup werkt hetzelfde voor een grotere scherm maar zal niet het hele scherm innemen maar een klein deel.
 
