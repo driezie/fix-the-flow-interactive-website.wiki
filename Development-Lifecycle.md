@@ -14,7 +14,7 @@ Ik heb voor de deeltaak en deze opdracht voor dit projectgever een wireflow gema
 
 Ik heb meeste gebruik gemaakt van mijn oudere schetsen die ik voor [Funda](https://www.funda.nl/) heb gemaakt.
 
-Voor meer informatie over de wireflow kan je vinden in ['Deeltaak wireflow'](https://github.com/driezie/fix-the-flow-interactive-website/wiki/Deeltaak-wireflow).
+Voor meer informatie over de wireflow kan je vinden in ['Deeltaak wireflow'](https://github.com/driezie/fix-the-flow-wireflow/wiki/Deeltaak-wireflow).
 
 # Bouwen
 
