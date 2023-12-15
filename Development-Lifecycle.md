@@ -110,7 +110,26 @@ function toggleMenu() {
 Ik heb een aantal feedback opties gekregen van mijn opdrachtgever en een maar medestudenten, deze issues zal ik op de nieuwe pagina verbeteren zodat ik deze issues kan afronden en afsluiten.
 
 # Testen
-Het testen moet nog bewerkt worden
+
+
+### Micro-test Mobile navbar
+Bij deze opdracht ga ik verschillende tweedejaars vragen om mijn micro interactie te maken.
+
+
+### Wat heb je getest?
+
+### Hoe heb je het getest?
+
+### Wat kwam er uit de test?
+
+
+> Senario 1 
+
+**Taak:** Bekijk je lijst die je hebt gedeeld met lijst naam: "Toekomstige Droomhuizen" en je wilt de gehele lijst delen met je partner (Jelte).
+
+**Senario:** ik (Lisanne) wil de lijst zien waar je je bewaarde huizen op slaat. Zoek hoe je naar deze pagina komt om uiteindelijk je lijst te kunnen delen en druk op de knop om de lijst te delen.
+
+
 
 
 
