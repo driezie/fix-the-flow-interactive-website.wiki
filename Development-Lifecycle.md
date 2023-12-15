@@ -111,14 +111,32 @@ Ik heb een aantal feedback opties gekregen van mijn opdrachtgever en een maar me
 
 # Testen
 
+(gemaakt door [@WesleySchorel](https://github.com/WesleySchorel) 
 
-### Micro-test Mobile navbar
-Bij deze opdracht ga ik verschillende tweedejaars vragen om mijn micro interactie te maken.
+### Wat heb je getest?
+Ik heb de pagina en de navigatie van de Funda website getest. Ik ging kijken of ik snapte hoe ik mijn toekomstige droomhuizen kon delen met mijn partner.
 
+### Hoe heb je het getest?
+Ik heb gekeken naar wat er zichtbaar was op alle pagina's en heb een voor mij een logische route gevolgd. Ik heb gekeken of ik de knoppen begreep en of mijn taak zonder hulp van de developer voltooid kon worden.
+
+### Wat kwam er uit de test?
+Uit de test kwam dat de groep pagina niet heel duidelijk was dat het de groep pagina was. Ook dacht hij dat bij de test je 1 huis kon delen en dus niet de hele groep met de persoon.
+
+> Senario 1 
+
+**Taak:** Bekijk je lijst die je hebt gedeeld met lijst naam: "Toekomstige Droomhuizen" en je wilt de gehele lijst delen met je partner (Jelte).
+
+**Senario:** ik (Lisanne) wil de lijst zien waar je je bewaarde huizen op slaat. Zoek hoe je naar deze pagina komt om uiteindelijk je lijst te kunnen delen en druk op de knop om de lijst te delen.
+
+***
+
+(gemaakt door [@](https://github.com/) 
 
 ### Wat heb je getest?
 
+
 ### Hoe heb je het getest?
+
 
 ### Wat kwam er uit de test?
 
@@ -128,8 +146,5 @@ Bij deze opdracht ga ik verschillende tweedejaars vragen om mijn micro interacti
 **Taak:** Bekijk je lijst die je hebt gedeeld met lijst naam: "Toekomstige Droomhuizen" en je wilt de gehele lijst delen met je partner (Jelte).
 
 **Senario:** ik (Lisanne) wil de lijst zien waar je je bewaarde huizen op slaat. Zoek hoe je naar deze pagina komt om uiteindelijk je lijst te kunnen delen en druk op de knop om de lijst te delen.
-
-
-
 
 
