@@ -133,13 +133,13 @@ Uit de test kwam dat de groep pagina niet heel duidelijk was dat het de groep pa
 (gemaakt door [@](https://github.com/) 
 
 ### Wat heb je getest?
-
+Ik moest van de taak de lijst delen voor mijn partner voor de lijst Toekomstige Droomhuizen
 
 ### Hoe heb je het getest?
-
+Ik heb op de "Toekomstige Huizen" pagina gedrukt d
 
 ### Wat kwam er uit de test?
-
+Dat ik uiteindelijk wel naar de deelknop kwam maar het was niet heel duidelijk waar de knop stond. Het zou ook wel fijn zijn om een deel knop te hebben in de groepen lijst zelf.
 
 > Senario 1 
 
